@@ -1,2 +1,2 @@
 ## RLeclercAcademia
-Référentiel pour centraliser le matériel académique: code de travaux, labs, devoirs, projets, notes, etc.
+Matériel académique de mon parcours universitaire: code de travaux, labs, devoirs, projets, notes, etc.
